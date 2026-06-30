@@ -1,0 +1,8 @@
+base_url: "https://dsc.kaznmu.kz"
+list_path: "/app_user_pl.php"
+detail_path: "/dean_workaround_pl.php"
+library_field: "Научная библиотека"
+library_status: "Согласовано"
+max_pages: 5
+page_size: 500
+require_confirmation: true   # the "press Enter" safety mode from your doc
