@@ -1,0 +1,7 @@
+auth_state.json
+students.xlsx
+logs/
+.env
+__pycache__/
+*.pyc
+.venv/
