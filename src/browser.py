@@ -10,5 +10,13 @@ def save_auth_state():
         context.storage_state(path="auth_state.json")
         browser.close()
 
+def get_context():
+    playwright = sync_playwright().start()
+    browser = playwright.chromium.launch(headless=False)
+    context = browser.new_context(storage_state="auth_state.json")
+    return browser, context
+
+
 if __name__ == "__main__":
     save_auth_state()
+
